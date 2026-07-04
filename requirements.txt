@@ -1,0 +1,6 @@
+pandas
+numpy
+matplotlib
+requests
+adjustText
+scikit-learn
